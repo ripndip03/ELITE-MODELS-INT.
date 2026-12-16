@@ -95,9 +95,7 @@ def bgsec(i, inner, h=None, extra="", w=1920, hh=1200, parallax=True):
 # ------------------------------------------------------------------ WELCOME (/)
 page("", '"Elite Male Models: International Luxury Male Companions Agency."',
      "Elite Male Models: International Luxury Male Companions Agency. Discretion, privacy, exclusivity, professionalism and safety.",
-     bgsec("bcb899_2d74fcb3a5b345d18ff578468232b2d3~mv2.jpg", f'''
-<div style="min-height:584px"></div>''', parallax=False) +
-     '''<section style="padding:120px 0 70px"><div class="wrap c" style="max-width:840px;font-size:12px">
+          '''<section style="padding:120px 0 70px"><div class="wrap c" style="max-width:840px;font-size:12px">
 <p>top escorts Europe, top escort models, model escort agency, luxury escort agency, famous celebrity escorts, porn star escort agency, elite escorts Prague, top escorts Mykonos, Only Fans agency, Rome escort agency, travel vacation escorts, BDSM escort agency</p><p>&#8203;</p>
 <p>elite escorts Madrid, Madrid escort agency, international travel escorts, London outcall escorts, London high-class escorts, luxury London escort agency, VIP London escorts, elite escorts London, elite escorts Marbella, elite escorts Berlin, VIP escorts Lugano, Monaco VIP escorts, Milan escort agency, Vienna VIP escorts, elite escorts Vienna, elite escorts Singapore, elite escorts Ibiza, Hong Kong VIP escorts, elite escorts Dubai, VIP escorts Cannes, elite escorts Maldives, elite escorts Geneva, elite escorts Zurich</p><p>&#8203;</p>
 <p>Barcelona outcall escorts, Barcelona high-class escorts, elite escorts BCN, elite Barcelona escorts, VIP escorts Barcelona, Barcelona VIP escort agency, escort girls BCN, top escorts Barcelona, Barcelona call girls, Barcelona escort agency, top model escorts Barcelona, escorts Barcelona, luxury escorts Barcelona, BDSM escorts Barcelona</p>
