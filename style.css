@@ -314,3 +314,36 @@ h1.page,.mhead h2{font-weight:500;letter-spacing:.06em;
 
 /* footer: sin recuadro opaco */
 footer .ov{display:none}
+
+/* =================== MÓVIL: ajustes finales =================== */
+html,body{max-width:100%;overflow-x:hidden}
+img{max-width:100%}
+.wrap{box-sizing:border-box}
+@media (max-width:1000px){
+  .wrap{width:auto!important;max-width:100%!important}
+  .cols2 img[style*="position:absolute"]{position:static!important;width:100%!important;height:auto!important;aspect-ratio:3/4;margin-top:16px}
+  .cols2 img[style*="position:absolute"]+img{aspect-ratio:3/2}
+  .cols2>div{min-height:0!important;padding-top:0!important}
+  .cols2 h2{width:auto!important;font-size:38px!important}
+}
+@media (max-width:700px){
+  .hero{height:300px}
+  .hero .band{top:95px;height:96px}
+  .hero .band a{font-size:6.6vw;letter-spacing:.06em}
+  .contactbar a{padding:9px 12px}
+  .contactbar .pill{font-size:13.5px;padding:10px 20px;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+  .slider{padding:24px 16px 32px;gap:10px}
+  .slider img{flex:0 0 78vw;height:auto;aspect-ratio:2/3}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-left:12px;padding-right:12px}
+  .mbody .side{min-height:460px}
+  h1.page{font-size:32px;padding:36px 14px;letter-spacing:.04em}
+  .mhead h2{font-size:38px}
+  .newsletter h2{font-size:34px}
+  .btn{max-width:calc(100vw - 40px);box-sizing:border-box}
+  .topnav>ul{max-height:calc(100vh - 96px);overflow-y:auto}
+  .topnav>ul>li>a{padding:12px 24px;display:block}
+  footer{height:auto;padding-bottom:40px}
+  footer .kw{padding:0 12px;line-height:1.8}
+  footer .copy{padding:0 12px;line-height:1.7}
+  #agegate .box,#agegate>div{max-width:calc(100vw - 32px);box-sizing:border-box}
+}
