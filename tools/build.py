@@ -35,7 +35,7 @@ HEADER = f'''<header>
 <nav class="topnav"><a class="logo" href="index.html">EMM</a><button class="burger" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">☰</button><ul>{nav()}</ul></nav>
 <div class="hero" style="background-image:url('{img("bcb899_993368139df6445e92898a75f3d46678~mv2.jpg",1920,1100)}')" role="img" aria-label="Elegant male escorts in Warsaw, Luxury male companions in Athens, Elite male escort agency in Oslo, Sophisticated male escorts in Edinburgh, High-class male companions in Reykjavik, Premier male escort services in Luxembourg City, Exclusive male escorts in Riga, Upscale male companions in Vilnius, Refined male escort agency in Tallinn, Distinguished male escorts in Bucharest, Top-tier male companions in Sofia">
 <div class="band"><a href="index.html">ELITE &nbsp;MALE MODELS</a></div></div>
-<div class="contactbar"><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+34 600 097 577">+34 655 273 574</a><a href="mailto:{EMAIL}">Members Area - Request Access</a></div>
+<div class="contactbar"><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+34 600 097 577"><span class="pill">+34 655 273 574</span></a><a href="mailto:{EMAIL}">Members Area - Request Access</a></div>
 </header>'''
 
 FOOTER = f'''<footer style="background-image:url('{img("bcb899_4e368bfd0c7e4c2a937a512bbd41e77b~mv2.jpg",1920,424)}')">
