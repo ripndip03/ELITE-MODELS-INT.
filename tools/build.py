@@ -46,8 +46,8 @@ HEADER = f'''<header>
 <circle cx="60" cy="60" r="56" fill="none" stroke="url(#gS)" stroke-width="2.2"/>
 <path d="M60 1.5 l3 3.5 -3 3.5 -3 -3.5z M60 111.5 l3 3.5 -3 3.5 -3 -3.5z" fill="url(#gA)"/>
 <text x="60" y="88" text-anchor="middle" class="cE" fill="url(#gE)">E</text>
-<g filter="url(#fD)"><text x="60" y="73" text-anchor="middle" class="cM" fill="url(#gA)" stroke="#3a2706" stroke-width=".5">MM</text>
-<text x="60" y="73" text-anchor="middle" class="cM" fill="url(#gS)">MM</text></g>
+<g filter="url(#fD)"><text x="61" y="75" text-anchor="middle" class="cM" fill="url(#gA)" stroke="#3a2706" stroke-width=".5">MM</text>
+<text x="61" y="75" text-anchor="middle" class="cM" fill="url(#gS)">MM</text></g>
 <path d="M34 80 h52" stroke="url(#gA)" stroke-width=".8"/><path d="M57 80 l3 -2.5 3 2.5 -3 2.5z" fill="url(#gA)"/>
 <text class="cT" fill="url(#gA)"><textPath href="#arc" startOffset="50%" text-anchor="middle">ELITE · MALE · MODELS</textPath></text>
 </svg></a><button class="burger" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">☰</button><ul>{nav()}</ul></nav>
