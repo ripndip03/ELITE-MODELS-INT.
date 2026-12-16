@@ -32,7 +32,25 @@ def nav():
     return "".join(out)
 
 HEADER = f'''<header>
-<nav class="topnav"><a class="logo mono" href="index.html" aria-label="EMM – Elite Male Models"><span class="e" aria-hidden="true">E</span><span class="mm" aria-hidden="true">MM</span></a><button class="burger" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">☰</button><ul>{nav()}</ul></nav>
+<nav class="topnav"><a class="logo crest" href="index.html" aria-label="EMM – Elite Male Models"><svg viewBox="0 0 120 120" aria-hidden="true">
+<defs>
+ <linearGradient id="gA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9cf8c"/><stop offset=".3" stop-color="#c79a45"/><stop offset=".55" stop-color="#8c6522"/><stop offset=".75" stop-color="#c39a4e"/><stop offset="1" stop-color="#6e4c14"/></linearGradient>
+ <linearGradient id="gE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9c7834"/><stop offset=".5" stop-color="#6f5019"/><stop offset="1" stop-color="#4a330d"/></linearGradient>
+ <linearGradient id="gS" x1="-1" y1="0" x2="0" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#fff6d6" stop-opacity="0"/><stop offset=".5" stop-color="#fff6d6" stop-opacity=".85"/><stop offset="1" stop-color="#fff6d6" stop-opacity="0"/>
+  <animate attributeName="x1" values="-1;1.2" dur="7s" repeatCount="indefinite"/><animate attributeName="x2" values="0;2.2" dur="7s" repeatCount="indefinite"/></linearGradient>
+ <filter id="fD" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="1" dy="1.4" stdDeviation=".6" flood-color="#000" flood-opacity=".9"/></filter>
+ <path id="arc" d="M18,60 a42,42 0 0 1 84,0"/>
+</defs>
+<circle cx="60" cy="60" r="56" fill="#0c0a08" fill-opacity=".55" stroke="url(#gA)" stroke-width="2.2"/>
+<circle cx="60" cy="60" r="51" fill="none" stroke="url(#gA)" stroke-width=".7"/>
+<circle cx="60" cy="60" r="56" fill="none" stroke="url(#gS)" stroke-width="2.2"/>
+<path d="M60 1.5 l3 3.5 -3 3.5 -3 -3.5z M60 111.5 l3 3.5 -3 3.5 -3 -3.5z" fill="url(#gA)"/>
+<text x="60" y="88" text-anchor="middle" class="cE" fill="url(#gE)">E</text>
+<g filter="url(#fD)"><text x="60" y="73" text-anchor="middle" class="cM" fill="url(#gA)" stroke="#3a2706" stroke-width=".5">MM</text>
+<text x="60" y="73" text-anchor="middle" class="cM" fill="url(#gS)">MM</text></g>
+<path d="M34 80 h52" stroke="url(#gA)" stroke-width=".8"/><path d="M57 80 l3 -2.5 3 2.5 -3 2.5z" fill="url(#gA)"/>
+<text class="cT" fill="url(#gA)"><textPath href="#arc" startOffset="50%" text-anchor="middle">ELITE · MALE · MODELS</textPath></text>
+</svg></a><button class="burger" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">☰</button><ul>{nav()}</ul></nav>
 <div class="hero" style="background-image:url('{img("bcb899_993368139df6445e92898a75f3d46678~mv2.jpg",1920,1100)}')" role="img" aria-label="Elegant male escorts in Warsaw, Luxury male companions in Athens, Elite male escort agency in Oslo, Sophisticated male escorts in Edinburgh, High-class male companions in Reykjavik, Premier male escort services in Luxembourg City, Exclusive male escorts in Riga, Upscale male companions in Vilnius, Refined male escort agency in Tallinn, Distinguished male escorts in Bucharest, Top-tier male companions in Sofia">
 <div class="band"><a href="index.html">ELITE &nbsp;MALE MODELS</a></div></div>
 <div class="contactbar"><a href="mailto:{EMAIL}"><span class="pill pill-mail">{EMAIL}</span></a><a href="tel:+34 600 097 577"><span class="pill pill-phone">+34 655 273 574</span></a><a href="mailto:{EMAIL}"><span class="pill pill-vip">Members Area - Request Access</span></a></div>
