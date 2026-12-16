@@ -248,3 +248,10 @@ h1.page,.mhead h2{font-weight:500;letter-spacing:.06em;
 @keyframes titlesheen{0%,60%{background-position:100% 0}100%{background-position:0 0}}
 @media (max-width:700px){.mhead h2{font-size:44px}}
 @media (prefers-reduced-motion:reduce){.hero .band a,h1.page,.mhead h2,.mhead p{animation:none}}
+
+/* Site name: gold 3D lettering, kept highly legible */
+.hero .band{background:rgba(12,10,8,.55);border-top:1px solid rgba(201,161,74,.45);border-bottom:1px solid rgba(201,161,74,.45)}
+.hero .band a{font-weight:600;color:transparent;
+  background:linear-gradient(180deg,#fff3c8 0%,#f1d488 22%,#d8ad4e 45%,#a97a24 58%,#e2bd62 72%,#f7e2a2 86%,#b98a30 100%);
+  -webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(1px 1px 0 #6e4b10) drop-shadow(1px 1px 0 #5a3c0c) drop-shadow(1px 1px 0 #462e08) drop-shadow(1px 1px 0 #352205) drop-shadow(3px 5px 6px rgba(0,0,0,.65))}
