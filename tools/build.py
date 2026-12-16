@@ -4,6 +4,8 @@ import html, os, shutil, sys, json
 from models import M, FB
 
 OUT = sys.argv[1]
+import time
+VER = str(int(time.time()))
 E = html.escape
 EMAIL = "elitemalemodelsagency@gmail.com"
 NEWS = "http://eepurl.com/btK6Un"
@@ -60,7 +62,7 @@ def page(slug, title, meta, body):
 <title>{E(title)}</title>
 <meta name="description" content="{E(meta)}">
 <link rel="canonical" href="https://www.elitemalemodels.com/{slug}">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v={VER}">
 </head>
 <body>
 {HEADER}
