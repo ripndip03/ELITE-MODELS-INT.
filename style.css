@@ -1,5 +1,5 @@
 /* Elite Male Models — static copy of the Wix site (base for the redesign) */
-@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;700&family=Raleway:wght@700&family=Open+Sans:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Pinyon+Script&family=Jost:wght@400;700&family=Raleway:wght@700&family=Open+Sans:wght@700&display=swap');
 :root{--futura:'Jost','Futura','Futura PT',sans-serif;--title:'Italiana',serif;--grey:#767676;--blue:#25318d;--w:980px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--futura);color:#000;background:#fff;line-height:1.4}
@@ -90,6 +90,16 @@ footer .copy{font-size:11px;margin-top:30px}
   .topnav .logo{position:static;transform:none;font-size:clamp(28px,3.6vw,42px);margin-right:10px}
   .topnav>ul>li>a{font-size:clamp(12px,1.62vw,20px);padding:0 clamp(4px,.9vw,12px)}
 }
+/* EMM logo: script lettering in gold with a moving shine */
+.topnav .logo{font-family:'Pinyon Script',cursive;font-size:50px;line-height:1.15;padding:0 6px;
+  background:linear-gradient(110deg,#8a6a24 0%,#c9a24a 18%,#f3dc8f 30%,#fff6d0 36%,#e2bc5e 44%,#a67c2e 60%,#d9b65c 75%,#f6e2a0 85%,#9c7428 100%);
+  background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 1px 0 rgba(90,60,10,.35));animation:goldshine 4.5s linear infinite}
+.topnav .logo:hover{animation-duration:1.6s}
+@keyframes goldshine{from{background-position:100% 0}to{background-position:-150% 0}}
+@media (prefers-reduced-motion:reduce){.topnav .logo{animation:none;background-position:40% 0}}
+@media (min-width:701px) and (max-width:1149px){.topnav .logo{font-size:clamp(34px,4.2vw,50px)}}
+
 /* ---------- Mobile ---------- */
 @media (max-width:1000px){
   .burger{display:none}
