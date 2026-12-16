@@ -91,7 +91,7 @@ footer .copy{font-size:11px;margin-top:30px}
   .topnav ul ul{position:static;display:block;box-shadow:none;padding-left:20px}
   .hero{height:420px}
   .hero .band{top:130px;height:110px}
-  .hero .band a{font-size:9vw}
+  .hero .band a{font-size:7vw;letter-spacing:.05em}
   .contactbar{grid-template-columns:1fr;height:auto}
   .contactbar a{padding:14px;font-size:15px}
   .grid{grid-template-columns:repeat(2,minmax(0,242px));gap:16px}
