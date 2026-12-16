@@ -70,6 +70,15 @@ def page(slug, title, meta, body):
 {body}
 </main>
 {FOOTER}
+<div id="agegate" class="agegate" role="dialog" aria-modal="true" aria-labelledby="agegate-t" hidden>
+ <div class="agebox">
+  <h2 id="agegate-t" class="t-title">Welcome</h2>
+  <p>Disclaimer: Please be advised that this website contains content and images not suitable for children. If you are under the age of 18 or are offended by adult-oriented websites please browse elsewhere. By choosing to continue past this page, you release and discharge the owner of this website and all parties involved with the creation, maintenance and hosting of this website of any and all liability which may arise from your actions.</p>
+  <div class="agebtns"><button class="btn btn-gold" id="age-yes">YES, I AM OVER 18</button><a class="btn btn-line" id="age-no" href="https://www.google.com">NO, I AM UNDER 18</a></div>
+ </div></div>
+<script>(function(){{var g=document.getElementById('agegate');try{{if(localStorage.getItem('emm_age18')==='1')return}}catch(e){{}}
+g.hidden=false;document.documentElement.style.overflow='hidden';
+document.getElementById('age-yes').onclick=function(){{try{{localStorage.setItem('emm_age18','1')}}catch(e){{}}g.classList.add('out');document.documentElement.style.overflow='';setTimeout(function(){{g.hidden=true}},500)}};}})();</script>
 </body>
 </html>
 '''
@@ -87,12 +96,7 @@ def bgsec(i, inner, h=None, extra="", w=1920, hh=1200, parallax=True):
 page("", '"Elite Male Models: International Luxury Male Companions Agency."',
      "Elite Male Models: International Luxury Male Companions Agency. Discretion, privacy, exclusivity, professionalism and safety.",
      bgsec("bcb899_2d74fcb3a5b345d18ff578468232b2d3~mv2.jpg", f'''
-<div class="wrap" style="display:flex;min-height:584px;align-items:center">
- <div style="width:440px;max-width:100%;background:rgba(255,255,255,.85);padding:50px 60px;text-align:center">
-  <h2 class="t-title" style="font-size:60px">Welcome</h2>
-  <p style="font-size:15px;margin:18px 0 36px">Disclaimer: Please be advised that this website contains content and images not suitable for children. If you are under the age of 18 or are offended by adult-oriented websites please browse elsewhere. By choosing to continue past this page, you release and discharge the owner of this website and all parties involved with the creation, maintenance and hosting of this website of any and all liability which may arise from your actions.</p>
-  <a class="btn btn-gold" href="male-companions.html" style="width:185px;height:86px;font-size:20px">ENTER</a>
- </div></div>''', parallax=False) +
+<div style="min-height:584px"></div>''', parallax=False) +
      '''<section style="padding:120px 0 70px"><div class="wrap c" style="max-width:840px;font-size:12px">
 <p>top escorts Europe, top escort models, model escort agency, luxury escort agency, famous celebrity escorts, porn star escort agency, elite escorts Prague, top escorts Mykonos, Only Fans agency, Rome escort agency, travel vacation escorts, BDSM escort agency</p><p>&#8203;</p>
 <p>elite escorts Madrid, Madrid escort agency, international travel escorts, London outcall escorts, London high-class escorts, luxury London escort agency, VIP London escorts, elite escorts London, elite escorts Marbella, elite escorts Berlin, VIP escorts Lugano, Monaco VIP escorts, Milan escort agency, Vienna VIP escorts, elite escorts Vienna, elite escorts Singapore, elite escorts Ibiza, Hong Kong VIP escorts, elite escorts Dubai, VIP escorts Cannes, elite escorts Maldives, elite escorts Geneva, elite escorts Zurich</p><p>&#8203;</p>

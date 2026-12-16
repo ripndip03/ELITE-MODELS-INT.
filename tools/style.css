@@ -186,3 +186,16 @@ form input,form textarea{border-radius:4px}
 .cols2 form input,.cols2 form textarea{background:rgba(255,255,255,.06);border:1px solid rgba(201,161,74,.4);color:var(--ivory)}
 main a{color:inherit}
 @media (max-width:700px){.topnav>ul{background:#0d0d0d}}
+
+/* Age verification pop-up */
+.agegate{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.72);backdrop-filter:blur(6px);animation:agein .5s ease both}
+.agegate[hidden]{display:none}
+.agegate.out{opacity:0;transition:opacity .5s}
+.agebox{width:440px;max-width:100%;max-height:100%;overflow:auto;background:rgba(255,255,255,.9);color:#000;padding:50px 50px 44px;text-align:center;border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,.6);animation:ageup .6s cubic-bezier(.2,.8,.2,1) both}
+.agebox h2{font-size:60px}
+.agebox p{font-size:15px;margin:18px 0 32px}
+.agebtns{display:flex;flex-direction:column;gap:14px;align-items:center}
+.agebtns .btn{width:280px;height:60px;font-size:16px}
+.agebox .btn-line{background:#111}
+@keyframes agein{from{opacity:0}to{opacity:1}}
+@keyframes ageup{from{opacity:0;transform:translateY(30px) scale(.97)}to{opacity:1;transform:none}}
