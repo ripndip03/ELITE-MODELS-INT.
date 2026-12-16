@@ -88,6 +88,13 @@ def page(slug, title, meta, body):
 {body}
 </main>
 {FOOTER}
+<script>(function(){{var w=document.querySelector('.slwrap');if(!w)return;var s=w.querySelector('.slider'),t;
+function step(){{var i=s.querySelector('img');return i?i.getBoundingClientRect().width+10:300}}
+function go(d){{var max=s.scrollWidth-s.clientWidth-2;if(d>0&&s.scrollLeft>=max)s.scrollTo({{left:0,behavior:'smooth'}});else if(d<0&&s.scrollLeft<=2)s.scrollTo({{left:max,behavior:'smooth'}});else s.scrollBy({{left:d*step(),behavior:'smooth'}})}}
+w.querySelector('.sl-next').onclick=function(){{go(1);rs()}};w.querySelector('.sl-prev').onclick=function(){{go(-1);rs()}};
+function rs(){{clearInterval(t);t=setInterval(function(){{go(1)}},3500)}}
+w.addEventListener('mouseenter',function(){{clearInterval(t)}});w.addEventListener('mouseleave',rs);
+s.addEventListener('touchstart',function(){{clearInterval(t)}},{{passive:true}});s.addEventListener('touchend',rs);rs()}})();</script>
 <div id="agegate" class="agegate" role="dialog" aria-modal="true" aria-labelledby="agegate-t" hidden>
  <div class="agebox">
   <h2 id="agegate-t" class="t-title">Welcome</h2>
@@ -400,7 +407,7 @@ for mo in M:
     gal = "".join(f'<img class="goldimg" src="{img(i, 676, 1014)}" alt="{E(mo["name"])}" loading="lazy">' for i in mo["gal"])
     info = ('<h4>ABOUT</h4>' + "".join(f"<p>{E(x)}</p>" for x in mo["about"]) + '<br><h4>PROFILE</h4>' + "".join(f"<p>{E(x)}</p>" for x in mo["profile"]) +
             '<br><h4>RATES</h4>' + "".join(f"<p>{E(x)}</p>" for x in mo["rates"]))
-    body = (f'<section class="mhead"><h2>{E(mo["name"])}</h2><p>{E(mo["sub"])}</p></section><section class="slider">{gal}</section>'
+    body = (f'<section class="mhead"><h2>{E(mo["name"])}</h2><p>{E(mo["sub"])}</p></section><section class="slwrap"><button class="sl-arrow sl-prev" type="button" aria-label="Previous">&#8249;</button><div class="slider">{gal}</div><button class="sl-arrow sl-next" type="button" aria-label="Next">&#8250;</button></section>'
             f'<section class="mbody"><div class="info">{info}</div><div class="side goldframe"><div style="background-image:url(\'{img(mo["side"], 980, 2400)}\')"></div></div></section>'
             f'<section class="mfoot"><div class="btns"><a class="btn btn-line" href="{FB}">PROVIDE FEEDBACK</a><a class="btn btn-gold" href="book-online.html">BOOK THIS MODEL</a></div>'
             f'<p><a href="book-online.html" style="text-decoration:none">ADVANCE BOOKING RECOMMENDED for this model our High Class Male Escort available exclusively through Elite Male Models, the ultimate Male Escort Agency. Contact Us for more information and bookings.</a></p></section>')

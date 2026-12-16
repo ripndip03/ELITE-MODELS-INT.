@@ -374,3 +374,15 @@ img{max-width:100%}
 .topnav ul ul a:hover,.topnav ul ul a:focus,.topnav ul ul a.on{transform:scale(1.18)}
 .topnav>ul>li>a{display:inline-block;transition:color .25s,text-shadow .25s,transform .25s cubic-bezier(.2,.8,.2,1)}
 .topnav>ul>li>a:hover,.topnav>ul>li>a.on{transform:scale(1.12)}
+
+/* Galería de modelo: sin barra, con flechas y pase automático */
+.slwrap{position:relative}
+.slwrap .slider{scrollbar-width:none;-ms-overflow-style:none}
+.slwrap .slider::-webkit-scrollbar{display:none}
+.sl-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:52px;height:52px;border-radius:50%;
+  border:1px solid rgba(201,161,74,.7);background:rgba(10,8,5,.55);color:#e3c06a;font:400 40px/1 'Bodoni Moda',serif;
+  display:flex;align-items:center;justify-content:center;padding:0 0 6px;cursor:pointer;backdrop-filter:blur(2px);
+  transition:transform .25s,box-shadow .25s,background .25s}
+.sl-arrow:hover{transform:translateY(-50%) scale(1.1);background:rgba(20,15,8,.8);box-shadow:0 0 14px rgba(201,161,74,.6);color:#f3d58a}
+.sl-prev{left:12px}.sl-next{right:12px}
+@media (max-width:700px){.sl-arrow{width:42px;height:42px;font-size:32px}.sl-prev{left:4px}.sl-next{right:4px}}
