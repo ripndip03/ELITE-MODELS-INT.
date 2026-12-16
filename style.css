@@ -275,3 +275,6 @@ h1.page,.mhead h2{font-weight:500;letter-spacing:.06em;
   background-size:260% 100%;-webkit-background-clip:text;background-clip:text;animation:goldshine 4s linear infinite}
 @media (min-width:701px) and (max-width:1149px){.topnav .logo.mono{width:96px;position:relative}.logo.mono .e{font-size:88px}.logo.mono .mm{font-size:32px}}
 .logo.mono .e,.logo.mono .mm,.logo.mono:hover .mm{-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (min-width:701px) and (max-width:1149px){.topnav .logo.mono{top:auto;left:auto}}
+.logo.mono .e{opacity:1;background-image:linear-gradient(180deg,#c49a4a 0%,#9a7430 45%,#6b4b16 100%);-webkit-text-stroke:0;
+  filter:drop-shadow(0 0 1px rgba(0,0,0,.6))}
