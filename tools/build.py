@@ -83,7 +83,7 @@ def page(slug, title, meta, body):
 <link rel="stylesheet" href="style.css?v={VER}">
 </head>
 <body>
-{HEADER}
+{HEADER.replace(f'<a href="{slug}.html">', f'<a class="on" href="{slug}.html">', 1) if '<ul' else HEADER}
 <main>
 {body}
 </main>

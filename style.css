@@ -361,3 +361,11 @@ img{max-width:100%}
 .topnav>ul{margin-left:150px;margin-right:150px}
 @media (min-width:701px) and (max-width:1149px){.topnav{height:130px}.topnav .logo.crest{width:120px;height:120px;top:auto;left:auto}.topnav>ul{margin:0}}
 @media (max-width:700px){.topnav{height:124px;padding:0 22px}.topnav .logo.crest{width:116px;height:116px;top:4px;left:12px}.topnav>ul{top:124px;margin:0}.topnav>ul{max-height:calc(100vh - 124px)}}
+
+/* Desplegables: solo letras, sin recuadro; opción marcada con brillo dorado */
+.topnav ul ul{background:none!important;border:0!important;box-shadow:none!important;padding:6px 0}
+.topnav ul ul a{background:none!important;color:var(--ivory);padding:7px 16px;letter-spacing:.06em;
+  text-shadow:0 1px 2px rgba(0,0,0,.95),0 0 10px rgba(0,0,0,.85),0 0 18px rgba(0,0,0,.7);transition:color .25s,text-shadow .25s}
+.topnav ul ul a:hover,.topnav ul ul a:focus,.topnav ul ul a.on{color:#f3d58a;
+  text-shadow:0 0 6px rgba(227,192,106,.9),0 0 14px rgba(201,161,74,.75),0 0 26px rgba(201,161,74,.45),0 1px 2px rgba(0,0,0,.9)}
+.topnav>ul>li>a.on,.topnav>ul>li>a:hover{color:#f3d58a;text-shadow:0 0 8px rgba(227,192,106,.7),0 0 18px rgba(201,161,74,.4)}
