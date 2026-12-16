@@ -145,7 +145,7 @@ footer .copy{font-size:11px;margin-top:30px}
 
 /* =================== DARK MARBLE THEME =================== */
 :root{--ivory:#f2ece0;--soft:#bdb6a8;--gold:#c9a14a;--gold2:#e3c06a}
-body{background:#0b0b0b url('marble.jpg') center/cover fixed;color:var(--ivory)}
+body{background:#0b0b0b url('marble.jpg') center top/100% auto repeat-y scroll;color:var(--ivory)}
 .topnav{background:rgba(8,8,8,.55);backdrop-filter:blur(3px);border-bottom:1px solid rgba(201,161,74,.25)}
 .topnav>ul>li>a{color:var(--ivory)}
 .topnav>ul>li>a:hover{color:var(--gold2)}
