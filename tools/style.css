@@ -347,3 +347,10 @@ img{max-width:100%}
   footer .copy{padding:0 12px;line-height:1.7}
   #agegate .box,#agegate>div{max-width:calc(100vw - 32px);box-sizing:border-box}
 }
+
+/* Crest: letras centradas y logo más grande */
+.logo.crest .cM{font-size:32px}
+.topnav{height:120px}
+.topnav .logo.crest{width:112px;height:112px}
+@media (min-width:701px) and (max-width:1149px){.topnav .logo.crest{width:100px;height:100px}}
+@media (max-width:700px){.topnav{height:104px}.topnav .logo.crest{width:94px;height:94px;left:14px}.topnav>ul{top:104px}}

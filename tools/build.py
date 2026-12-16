@@ -45,10 +45,10 @@ HEADER = f'''<header>
 <circle cx="60" cy="60" r="51" fill="none" stroke="url(#gA)" stroke-width=".7"/>
 <circle cx="60" cy="60" r="56" fill="none" stroke="url(#gS)" stroke-width="2.4"/><circle cx="60" cy="60" r="51" fill="none" stroke="url(#gS)" stroke-width="1"/>
 <path d="M60 1.5 l3 3.5 -3 3.5 -3 -3.5z M60 111.5 l3 3.5 -3 3.5 -3 -3.5z" fill="url(#gA)"/>
-<text x="55" y="96" text-anchor="middle" class="cE" fill="url(#gE)">E</text><text x="55" y="96" text-anchor="middle" class="cE" fill="url(#gS)" fill-opacity=".55">E</text>
-<g filter="url(#fD)"><text x="61" y="75" text-anchor="middle" class="cM" fill="url(#gA)" stroke="#3a2706" stroke-width=".5">MM</text>
-<text x="61" y="75" text-anchor="middle" class="cM" fill="url(#gS)">MM</text></g>
-<path d="M34 80 h52" stroke="url(#gA)" stroke-width=".8"/><path d="M57 80 l3 -2.5 3 2.5 -3 2.5z" fill="url(#gA)"/>
+<text x="50" y="90" text-anchor="middle" class="cE" fill="url(#gE)">E</text><text x="50" y="90" text-anchor="middle" class="cE" fill="url(#gS)" fill-opacity=".55">E</text>
+<g filter="url(#fD)"><text x="54.6" y="73" text-anchor="middle" class="cM" fill="url(#gA)" stroke="#3a2706" stroke-width=".5">MM</text>
+<text x="54.6" y="73" text-anchor="middle" class="cM" fill="url(#gS)">MM</text></g>
+<path d="M36 79 h48" stroke="url(#gA)" stroke-width=".8"/><path d="M57 79 l3 -2.5 3 2.5 -3 2.5z" fill="url(#gA)"/>
 <text class="cT" fill="url(#gA)"><textPath href="#arc" startOffset="50%" text-anchor="middle">ELITE · MALE · MODELS</textPath></text>
 </svg></a><button class="burger" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">☰</button><ul>{nav()}</ul></nav>
 <div class="hero" style="background-image:url('{img("bcb899_993368139df6445e92898a75f3d46678~mv2.jpg",1920,1100)}')" role="img" aria-label="Elegant male escorts in Warsaw, Luxury male companions in Athens, Elite male escort agency in Oslo, Sophisticated male escorts in Edinburgh, High-class male companions in Reykjavik, Premier male escort services in Luxembourg City, Exclusive male escorts in Riga, Upscale male companions in Vilnius, Refined male escort agency in Tallinn, Distinguished male escorts in Bucharest, Top-tier male companions in Sofia">
