@@ -28,7 +28,7 @@ def nav():
     out = []
     for name, slug, sub in NAV:
         s = "".join(f'<li><a href="{L(x)}">{E(n)}</a></li>' for n, x in sub)
-        out.append(f'<li><a href="{L(slug)}">{name}</a>{f"<ul>{s}</ul>" if s else ""}</li>')
+        out.append(f'<li{" class=\"has-sub\"" if s else ""}><a href="{L(slug)}">{name}</a>{f"<button class=\"sub-t\" type=\"button\" aria-label=\"Submenu\" aria-expanded=\"false\">&#9662;</button><ul>{s}</ul>" if s else ""}</li>')
     return "".join(out)
 
 HEADER = f'''<header>
@@ -95,6 +95,15 @@ w.querySelector('.sl-next').onclick=function(){{go(1);rs()}};w.querySelector('.s
 function rs(){{clearInterval(t);t=setInterval(function(){{go(1)}},3500)}}
 w.addEventListener('mouseenter',function(){{clearInterval(t)}});w.addEventListener('mouseleave',rs);
 s.addEventListener('touchstart',function(){{clearInterval(t)}},{{passive:true}});s.addEventListener('touchend',rs);rs()}})();</script>
+<script>(function(){{var n=document.querySelector('.topnav');if(!n)return;
+n.querySelectorAll('.sub-t').forEach(function(b){{b.addEventListener('click',function(e){{e.preventDefault();var li=b.parentNode,o=li.classList.toggle('sub-open');b.setAttribute('aria-expanded',o)}})}});
+var touch=window.matchMedia('(hover:none)');
+n.querySelectorAll('li.has-sub>a').forEach(function(a){{a.addEventListener('click',function(e){{if(!touch.matches||window.innerWidth<=700)return;var li=a.parentNode;
+if(!li.classList.contains('sub-open')){{e.preventDefault();n.querySelectorAll('li.sub-open').forEach(function(x){{x.classList.remove('sub-open')}});li.classList.add('sub-open')}}}})}});
+document.addEventListener('click',function(e){{if(!n.contains(e.target))n.querySelectorAll('li.sub-open').forEach(function(x){{if(window.innerWidth>700)x.classList.remove('sub-open')}})}})}})();</script>
+<script>(function(){{if(!window.matchMedia('(hover:none)').matches||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){{es.forEach(function(e){{e.target.classList.toggle('inview',e.intersectionRatio>=.75)}})}},{{threshold:[0,.75,1]}});
+document.querySelectorAll('.card,.goldimg,.goldframe').forEach(function(el){{io.observe(el)}})}})();</script>
 <div id="agegate" class="agegate" role="dialog" aria-modal="true" aria-labelledby="agegate-t" hidden>
  <div class="agebox">
   <h2 id="agegate-t" class="t-title">Welcome</h2>

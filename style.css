@@ -386,3 +386,30 @@ img{max-width:100%}
 .sl-arrow:hover{transform:translateY(-50%) scale(1.1);background:rgba(20,15,8,.8);box-shadow:0 0 14px rgba(201,161,74,.6);color:#f3d58a}
 .sl-prev{left:12px}.sl-next{right:12px}
 @media (max-width:700px){.sl-arrow{width:42px;height:42px;font-size:32px}.sl-prev{left:4px}.sl-next{right:4px}}
+
+/* ===== Usabilidad táctil / móvil ===== */
+.sub-t{display:none}
+.topnav li.sub-open>ul{display:block}
+@media (max-width:700px){
+  .burger{font-size:36px;width:52px;height:52px;line-height:1;padding:0}
+  .topnav>ul>li{position:relative}
+  .topnav>ul>li>a{padding:14px 64px 14px 24px}
+  .topnav ul ul{display:none!important;padding:0 0 8px 14px}
+  .topnav li.sub-open>ul{display:block!important}
+  .sub-t{display:flex;align-items:center;justify-content:center;position:absolute;right:12px;top:4px;width:48px;height:44px;
+    background:none;border:0;color:var(--gold2);font-size:20px;cursor:pointer;transition:transform .25s}
+  .topnav li.sub-open>.sub-t{transform:rotate(180deg)}
+  .topnav ul ul a{padding:11px 16px;font-size:16px}
+}
+/* En pantallas táctiles no hay "hover": el efecto se ve al tocar */
+@media (hover:none){
+  .topnav ul ul a:hover:not(.on),.topnav>ul>li>a:hover:not(.on){transform:none;color:var(--ivory);text-shadow:0 1px 2px rgba(0,0,0,.95)}
+  .topnav ul ul a:active,.topnav>ul>li>a:active{color:#f3d58a;transform:scale(1.12);text-shadow:0 0 6px rgba(227,192,106,.9),0 0 14px rgba(201,161,74,.75)}
+  .sl-arrow:hover{transform:translateY(-50%);box-shadow:none}
+  .sl-arrow:active{transform:translateY(-50%) scale(.92);box-shadow:0 0 14px rgba(201,161,74,.6)}
+}
+@media (hover:none){
+  .card.inview,.goldimg.inview,.goldframe.inview{
+    background-image:linear-gradient(110deg,#7a5414 0%,#a97d25 15%,#d4ab4c 28%,#f4dc94 36%,#fff2c4 40%,#e3c06a 46%,#b8892b 60%,#8b6418 72%,#c9a14a 86%,#7a5414 100%);
+    background-size:260% 100%;animation:goldshine 9s linear infinite}
+}
