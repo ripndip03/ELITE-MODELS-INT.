@@ -311,3 +311,6 @@ h1.page,.mhead h2{font-weight:500;letter-spacing:.06em;
   animation:titlein 1.6s cubic-bezier(.2,.8,.2,1) both,titlesweep 4.5s linear 1.6s infinite}
 @keyframes titlesweep{from{background-position:120% 0,0 0}to{background-position:-20% 0,0 0}}
 @media (prefers-reduced-motion:reduce){.hero .band a{animation:none}}
+
+/* footer: sin recuadro opaco */
+footer .ov{display:none}
