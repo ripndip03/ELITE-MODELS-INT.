@@ -90,15 +90,19 @@ footer .copy{font-size:11px;margin-top:30px}
   .topnav .logo{position:static;transform:none;font-size:clamp(28px,3.6vw,42px);margin-right:10px}
   .topnav>ul>li>a{font-size:clamp(12px,1.62vw,20px);padding:0 clamp(4px,.9vw,12px)}
 }
-/* EMM logo: script lettering in gold with a moving shine */
-.topnav .logo{font-family:'Pinyon Script',cursive;font-size:50px;line-height:1.15;padding:0 6px;
-  background:linear-gradient(110deg,#8a6a24 0%,#c9a24a 18%,#f3dc8f 30%,#fff6d0 36%,#e2bc5e 44%,#a67c2e 60%,#d9b65c 75%,#f6e2a0 85%,#9c7428 100%);
-  background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 1px 0 rgba(90,60,10,.35));animation:goldshine 4.5s linear infinite}
-.topnav .logo:hover{animation-duration:1.6s}
-@keyframes goldshine{from{background-position:100% 0}to{background-position:-150% 0}}
+/* EMM logo: script lettering in antique gold with a moving shine */
+.topnav{height:96px}
+.hero{margin-top:0}
+.topnav .logo{font-family:'Pinyon Script',cursive;font-size:76px;line-height:1;padding:4px 10px 10px;letter-spacing:.02em;font-weight:400;
+  background:linear-gradient(110deg,#5a3c0c 0%,#8b6418 14%,#b8892b 26%,#e3c06a 34%,#f4dc94 38%,#c4962f 46%,#8f6519 58%,#6e4b10 66%,#a97d25 76%,#dcb558 86%,#7a5414 100%);
+  background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:.6px rgba(92,62,10,.55);
+  filter:drop-shadow(0 1px 0 rgba(60,38,6,.55)) drop-shadow(0 2px 3px rgba(90,60,10,.25));animation:goldshine 5s linear infinite}
+.topnav .logo:hover{animation-duration:1.8s}
+@keyframes goldshine{from{background-position:100% 0}to{background-position:-160% 0}}
 @media (prefers-reduced-motion:reduce){.topnav .logo{animation:none;background-position:40% 0}}
-@media (min-width:701px) and (max-width:1149px){.topnav .logo{font-size:clamp(34px,4.2vw,50px)}}
+@media (min-width:701px) and (max-width:1149px){.topnav .logo{font-size:clamp(52px,6.4vw,76px)}}
+@media (max-width:700px){.topnav .logo{font-size:60px}}
 
 /* ---------- Mobile ---------- */
 @media (max-width:1000px){
@@ -123,7 +127,7 @@ footer .copy{font-size:11px;margin-top:30px}
 @media (max-width:700px){
   .burger{display:block}
   .topnav{justify-content:flex-end;padding:0 20px}
-  .topnav>ul{display:none;position:absolute;top:83px;left:0;right:0;background:#fff;flex-direction:column;padding:10px 0;box-shadow:0 6px 12px rgba(0,0,0,.15)}
+  .topnav>ul{display:none;position:absolute;top:96px;left:0;right:0;background:#fff;flex-direction:column;padding:10px 0;box-shadow:0 6px 12px rgba(0,0,0,.15)}
   .topnav>ul.open{display:flex}
   .topnav ul ul{position:static;display:block;box-shadow:none;padding-left:20px}
 }
