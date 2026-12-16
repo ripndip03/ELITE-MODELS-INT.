@@ -354,3 +354,10 @@ img{max-width:100%}
 .topnav .logo.crest{width:112px;height:112px}
 @media (min-width:701px) and (max-width:1149px){.topnav .logo.crest{width:100px;height:100px}}
 @media (max-width:700px){.topnav{height:104px}.topnav .logo.crest{width:94px;height:94px;left:14px}.topnav>ul{top:104px}}
+
+/* Crest casi a todo el alto de la barra */
+.topnav{height:150px}
+.topnav .logo.crest{width:140px;height:140px;top:5px;left:20px;transform:none}
+.topnav>ul{margin-left:150px;margin-right:150px}
+@media (min-width:701px) and (max-width:1149px){.topnav{height:130px}.topnav .logo.crest{width:120px;height:120px;top:auto;left:auto}.topnav>ul{margin:0}}
+@media (max-width:700px){.topnav{height:124px;padding:0 22px}.topnav .logo.crest{width:116px;height:116px;top:4px;left:12px}.topnav>ul{top:124px;margin:0}.topnav>ul{max-height:calc(100vh - 124px)}}
