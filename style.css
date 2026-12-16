@@ -301,3 +301,13 @@ h1.page,.mhead h2{font-weight:500;letter-spacing:.06em;
 /* Crest always visible, pinned to the top-left corner */
 .topnav .logo.crest{display:block;left:24px}
 @media (min-width:1001px) and (max-width:1149px){.topnav .logo.crest{display:block}}
+
+/* Site name: same moving light sweep as the crest */
+.hero .band a{
+  background-image:linear-gradient(110deg,rgba(255,251,232,0) 42%,rgba(255,251,232,.95) 50%,rgba(255,251,232,0) 58%),
+                   linear-gradient(180deg,#d9b86a 0%,#bf9341 20%,#9c7329 42%,#6f4f17 58%,#a07a32 72%,#c9a35a 86%,#7d5a1c 100%);
+  background-size:300% 100%,100% 100%;background-repeat:no-repeat;background-position:120% 0,0 0;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:titlein 1.6s cubic-bezier(.2,.8,.2,1) both,titlesweep 4.5s linear 1.6s infinite}
+@keyframes titlesweep{from{background-position:120% 0,0 0}to{background-position:-20% 0,0 0}}
+@media (prefers-reduced-motion:reduce){.hero .band a{animation:none}}
