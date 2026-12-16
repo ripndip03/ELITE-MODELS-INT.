@@ -82,6 +82,11 @@ footer .kw{font-size:9px;margin-top:36px}
 footer .kw a,footer .copy a{text-decoration:none}
 footer .copy{font-size:11px;margin-top:30px}
 
+
+/* EMM logo left of the menu (as on Wix) */
+.topnav .logo{position:absolute;left:max(24px,calc(50% - 780px));top:50%;transform:translateY(-50%);font-family:var(--title);font-size:42px;color:#000;text-decoration:none;line-height:1}
+@media (min-width:1001px) and (max-width:1399px){.topnav .logo{display:none}}
+
 /* ---------- Mobile ---------- */
 @media (max-width:1000px){
   .burger{display:block}
