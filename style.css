@@ -1,0 +1,107 @@
+/* Elite Male Models — static copy of the Wix site (base for the redesign) */
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;700&family=Raleway:wght@700&family=Open+Sans:wght@700&display=swap');
+:root{--futura:'Jost','Futura','Futura PT',sans-serif;--title:'Italiana',serif;--grey:#767676;--blue:#25318d;--w:980px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--futura);color:#000;background:#fff;line-height:1.4}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:var(--w);max-width:100%;margin:0 auto;padding:0 14px}
+.c{text-align:center}
+
+/* ---------- Header ---------- */
+.topnav{height:83px;background:#fff;display:flex;align-items:center;justify-content:center;position:relative;z-index:20}
+.topnav>ul{list-style:none;display:flex}
+.topnav>ul>li{position:relative}
+.topnav>ul>li>a{display:block;padding:0 12px;line-height:30px;font-size:20px;text-decoration:none;color:#000}
+.topnav>ul>li>a:hover{color:var(--grey)}
+.topnav ul ul{list-style:none;position:absolute;top:100%;left:0;background:#fff;min-width:220px;display:none;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+.topnav li:hover>ul{display:block}
+.topnav ul ul a{display:block;padding:8px 16px;font-size:16px;text-decoration:none;color:#000;white-space:nowrap}
+.topnav ul ul a:hover{background:#eee}
+.burger{display:none;background:none;border:0;font-size:30px;cursor:pointer}
+.hero{position:relative;height:580px;background:#000 center/cover no-repeat}
+.hero .band{position:absolute;left:0;right:0;top:170px;height:151px;background:rgba(255,255,255,.52);display:flex;align-items:center;justify-content:center}
+.hero .band a{font-family:var(--title);font-size:79px;letter-spacing:.1em;color:#000;text-decoration:none;white-space:nowrap}
+.contactbar{display:grid;grid-template-columns:1fr 1fr 1fr;height:81px}
+.contactbar a{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;letter-spacing:.1em;text-decoration:underline;color:#000}
+.contactbar a:nth-child(1),.contactbar a:nth-child(3){background:#e3e3e3}
+.contactbar a:nth-child(1){color:#242323}
+.contactbar a:nth-child(2){background:#cbcbcb}
+
+/* ---------- Generic sections ---------- */
+section{position:relative}
+.bg{background-position:center;background-size:cover;background-repeat:no-repeat}
+.parallax{background-attachment:fixed}
+.pad{padding:60px 0}
+h1.page{font-family:var(--title);font-size:59px;font-weight:700;text-align:center;padding:85px 14px 90px}
+.t-title{font-family:var(--title);font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:#000;color:#fff;text-decoration:none;font-family:var(--futura);font-size:16px;letter-spacing:.1em;border:0;cursor:pointer;transition:opacity .2s}
+.btn:hover{opacity:.8}
+.newsletter{padding:56px 0 60px;text-align:center}
+.newsletter h2{font-family:var(--title);font-weight:400;font-size:45px;margin-bottom:22px}
+.newsletter .btn{width:300px;height:68px}
+.booknow{text-align:center;padding:40px 0}
+.booknow .btn{width:260px;height:67px}
+.blue{color:var(--blue);font-size:30px;font-weight:400}
+.grey{color:var(--grey)}
+p+p{margin-top:0}
+
+/* ---------- Model grid (city pages) ---------- */
+.grid{display:grid;grid-template-columns:repeat(4,242px);gap:22px 0;justify-content:center;padding:0 0 40px}
+.card{position:relative;display:block;width:242px;height:475px;text-decoration:none}
+.card img{width:100%;height:100%;object-fit:cover}
+.card span{position:absolute;top:0;left:6px;right:6px;text-align:center;font-size:17px;color:#000;background:rgba(255,255,255,.75);padding:2px 4px}
+
+/* ---------- Model profile ---------- */
+.mhead{text-align:center;padding:63px 14px 0}
+.mhead h2{font-family:var(--title);font-weight:400;font-size:68px}
+.mhead p{font-weight:700;font-size:20px;margin-top:10px}
+.slider{display:flex;gap:10px;overflow-x:auto;padding:50px 72px 64px;scroll-snap-type:x mandatory}
+.slider img{flex:0 0 338px;height:507px;object-fit:cover;scroll-snap-align:start}
+.mbody{display:grid;grid-template-columns:490px 490px;justify-content:center}
+.mbody .info{padding:49px 32px;text-align:center}
+.mbody h4{font-size:30px;font-weight:400;padding:10px 0}
+.mbody p{font-size:18px;color:var(--grey);line-height:1.7}
+.mbody .side{background:center/cover no-repeat;min-height:100%}
+.mfoot{text-align:center;padding:74px 14px 72px}
+.mfoot .btns{display:flex;justify-content:center;gap:120px;margin-bottom:80px}
+.mfoot .btn{width:300px;height:69px}
+.mfoot p{font-size:19px;max-width:843px;margin:0 auto}
+
+/* ---------- Forms ---------- */
+form .f{display:flex;flex-direction:column;gap:4px;margin-bottom:16px}
+form label{font-size:15px}
+form input,form textarea{font-family:var(--futura);font-size:15px;padding:10px;border:1px solid #999;background:#fff;width:100%}
+
+/* ---------- Footer ---------- */
+footer{position:relative;height:424px;background:#000 center/cover no-repeat;text-align:center}
+footer .ov{position:absolute;left:0;right:0;top:46px;height:332px;background:rgba(0,0,0,.18)}
+footer .in{position:relative;padding-top:76px}
+footer .icons{display:flex;justify-content:center;align-items:center;gap:22px}
+footer .kw{font-size:9px;margin-top:36px}
+footer .kw a,footer .copy a{text-decoration:none}
+footer .copy{font-size:11px;margin-top:30px}
+
+/* ---------- Mobile ---------- */
+@media (max-width:1000px){
+  .burger{display:block}
+  .topnav{justify-content:flex-end;padding:0 20px}
+  .topnav>ul{display:none;position:absolute;top:83px;left:0;right:0;background:#fff;flex-direction:column;padding:10px 0;box-shadow:0 6px 12px rgba(0,0,0,.15)}
+  .topnav>ul.open{display:flex}
+  .topnav ul ul{position:static;display:block;box-shadow:none;padding-left:20px}
+  .hero{height:420px}
+  .hero .band{top:130px;height:110px}
+  .hero .band a{font-size:9vw}
+  .contactbar{grid-template-columns:1fr;height:auto}
+  .contactbar a{padding:14px;font-size:15px}
+  .grid{grid-template-columns:repeat(2,minmax(0,242px));gap:16px}
+  .card{width:auto;height:auto;aspect-ratio:242/475}
+  .mbody{grid-template-columns:1fr}
+  .mbody .side{min-height:600px}
+  .mfoot .btns{flex-direction:column;align-items:center;gap:20px}
+  .cols3{grid-template-columns:1fr!important}
+  .cols3 .sideimg{min-height:400px}
+  .cols2{grid-template-columns:1fr!important}
+  h1.page{font-size:40px;padding:50px 14px}
+  .parallax{background-attachment:scroll}
+}
