@@ -35,7 +35,7 @@ HEADER = f'''<header>
 <nav class="topnav"><a class="logo" href="index.html">EMM</a><button class="burger" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">☰</button><ul>{nav()}</ul></nav>
 <div class="hero" style="background-image:url('{img("bcb899_993368139df6445e92898a75f3d46678~mv2.jpg",1920,1100)}')" role="img" aria-label="Elegant male escorts in Warsaw, Luxury male companions in Athens, Elite male escort agency in Oslo, Sophisticated male escorts in Edinburgh, High-class male companions in Reykjavik, Premier male escort services in Luxembourg City, Exclusive male escorts in Riga, Upscale male companions in Vilnius, Refined male escort agency in Tallinn, Distinguished male escorts in Bucharest, Top-tier male companions in Sofia">
 <div class="band"><a href="index.html">ELITE &nbsp;MALE MODELS</a></div></div>
-<div class="contactbar"><a href="mailto:{EMAIL}">{EMAIL}</a><a href="tel:+34 600 097 577"><span class="pill">+34 655 273 574</span></a><a href="mailto:{EMAIL}">Members Area - Request Access</a></div>
+<div class="contactbar"><a href="mailto:{EMAIL}"><span class="pill pill-mail">{EMAIL}</span></a><a href="tel:+34 600 097 577"><span class="pill pill-phone">+34 655 273 574</span></a><a href="mailto:{EMAIL}"><span class="pill pill-vip">Members Area - Request Access</span></a></div>
 </header>'''
 
 FOOTER = f'''<footer style="background-image:url('{img("bcb899_4e368bfd0c7e4c2a937a512bbd41e77b~mv2.jpg",1920,424)}')">
@@ -49,9 +49,9 @@ FOOTER = f'''<footer style="background-image:url('{img("bcb899_4e368bfd0c7e4c2a9
 def newsletter(white=False, bg=None):
     st = f' style="background:{bg}"' if bg else ""
     col = ' style="color:#fff"' if white else ""
-    return f'<section class="newsletter"{st}><h2{col}>Receive Our Newsletter</h2><a class="btn" href="{NEWS}" target="_blank" rel="noopener">JOIN MAILING LIST</a></section>'
+    return f'<section class="newsletter"{st}><h2{col}>Receive Our Newsletter</h2><a class="btn btn-line" href="{NEWS}" target="_blank" rel="noopener">JOIN MAILING LIST</a></section>'
 
-BOOKNOW = f'<section class="booknow"><a class="btn" href="{NEWS}" target="_blank" rel="noopener">BOOK ONLINE</a></section>'
+BOOKNOW = f'<section class="booknow"><a class="btn btn-gold" href="{NEWS}" target="_blank" rel="noopener">BOOK ONLINE</a></section>'
 
 def page(slug, title, meta, body):
     doc = f'''<!DOCTYPE html>
@@ -91,7 +91,7 @@ page("", '"Elite Male Models: International Luxury Male Companions Agency."',
  <div style="width:440px;max-width:100%;background:rgba(255,255,255,.85);padding:50px 60px;text-align:center">
   <h2 class="t-title" style="font-size:60px">Welcome</h2>
   <p style="font-size:15px;margin:18px 0 36px">Disclaimer: Please be advised that this website contains content and images not suitable for children. If you are under the age of 18 or are offended by adult-oriented websites please browse elsewhere. By choosing to continue past this page, you release and discharge the owner of this website and all parties involved with the creation, maintenance and hosting of this website of any and all liability which may arise from your actions.</p>
-  <a class="btn" href="male-companions.html" style="width:185px;height:86px;font-size:20px">ENTER</a>
+  <a class="btn btn-gold" href="male-companions.html" style="width:185px;height:86px;font-size:20px">ENTER</a>
  </div></div>''', parallax=False) +
      '''<section style="padding:120px 0 70px"><div class="wrap c" style="max-width:840px;font-size:12px">
 <p>top escorts Europe, top escort models, model escort agency, luxury escort agency, famous celebrity escorts, porn star escort agency, elite escorts Prague, top escorts Mykonos, Only Fans agency, Rome escort agency, travel vacation escorts, BDSM escort agency</p><p>&#8203;</p>
@@ -110,7 +110,7 @@ page("male-companions", '"Elite Male Models: Europe\'s Premier Escort Boys Agenc
      '<section class="c" style="padding:36px 14px 42px"><h2 class="t-title" style="font-size:54px">Featured Exclusive Male Companions</h2></section>' +
      '<section class="cols5" style="display:grid;grid-template-columns:repeat(5,1fr);height:877px">' +
      "".join(f'<img src="{img(i, 404, 1754)}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover">' for i in featured) + '</section>' +
-     '<section class="c" style="padding:37px 0 40px"><a class="btn" href="elite-male-europe-companion.html" style="width:340px;height:68px">VIEW EUROPE MODELS</a></section>' +
+     '<section class="c" style="padding:37px 0 40px"><a class="btn btn-line" href="elite-male-europe-companion.html" style="width:340px;height:68px">VIEW EUROPE MODELS</a></section>' +
      bgsec("bcb899_b6a36c9d67c242acb45da4f1ab913c92~mv2.jpg", '''<div class="wrap c" style="color:#fff;padding:62px 14px 70px;font-size:18px">
 <h2 class="t-title" style="font-size:42px;margin-bottom:28px">Our Male Escort Agency represents the most outstanding companions around the world since 2013.</h2>
 <p style="font-weight:700">Welcome to a realm of unparalleled sophistication and refinement in the world of male companionship. Our commitment is to redefine the standards of escort services, and we proudly introduce our exclusive collection of luxury male escorts who not only possess striking looks but also exude professionalism. Prepare to embark on an exquisite journey, as our distinguished escorts guarantee an unforgettable experience that surpasses all expectations, ensuring your desire to return.</p>
@@ -281,7 +281,7 @@ def field(label, typ="text", req=False, area=False):
     inp = f'<textarea name="{n}" rows="4"{r}></textarea>' if area else f'<input type="{typ}" name="{n}"{r}>'
     return f'<div class="f"><label>{label}{" *" if req else ""}</label>{inp}</div>'
 def form(fields, button, style="", btnstyle=""):
-    return f'<form action="mailto:{EMAIL}" method="post" enctype="text/plain" style="{style}">{"".join(fields)}<button class="btn" type="submit" style="{btnstyle}">{button}</button></form>'
+    return f'<form action="mailto:{EMAIL}" method="post" enctype="text/plain" style="{style}">{"".join(fields)}<button class="btn btn-gold" type="submit" style="{btnstyle}">{button}</button></form>'
 
 page("book-online", "\"Book a Model Online | Explore Male VIP Models and Luxury Gigolos for Exclusive Experiences.\"",
      "\"Embark on a journey of refined companionship with elite male figures, celebrated adult stars, and VIP male models at Elite Male Models—the foremost Male Escort Agency in Europe and worldwide. Elevate your experiences with unmatched exclusivity. Secure your reservation online for an effortlessly sophisticated encounter in luxury.\"",
@@ -293,7 +293,7 @@ page("book-online", "\"Book a Model Online | Explore Male VIP Models and Luxury 
      f'''<section class="cols2" style="display:grid;grid-template-columns:1fr 1fr;min-height:1042px;background:#111">
 <div class="bg" style="background-image:url('{img("bcb899_2d74fcb3a5b345d18ff578468232b2d3~mv2.jpg", 1008, 2084)}');min-height:500px"></div>
 <div style="padding:126px 30px 60px"><h2 class="t-title c" style="font-size:67px;color:#fff">BOOK ONLINE</h2>
-<div style="background:#fff;padding:30px;margin-top:60px"><h2 style="font-size:30px;font-weight:700;margin-bottom:30px">Contact Us</h2>''' +
+<div style="padding:30px;margin-top:60px" class="panel"><h2 style="font-size:30px;font-weight:700;margin-bottom:30px">Contact Us</h2>''' +
      form([field("Name", req=True), field("Phone", req=True), field("Email", "email", True), field("Booking Requests", req=True, area=True)], "Send", btnstyle="width:147px;height:42px;border-radius:300px") +
      '</div></div></section>' + newsletter(white=True, bg="#111"))
 
@@ -328,7 +328,7 @@ page("vip-access", "Elite Male Models Companions | Agency of Male Models Discree
 <img src="{img("bcb899_b6a36c9d67c242acb45da4f1ab913c92~mv2.jpg", 620, 412)}" alt="" style="position:absolute;left:70px;top:530px;width:310px;height:206px;object-fit:cover"></div>
 <div style="padding-top:120px">''' +
      form([field("Name", req=True), field("Phone Number", req=True), field("Email", "email", True), field("Are you already a client?", req=True), field("Type your message here...", area=True)],
-          "Submit", btnstyle="width:100%;height:40px;background:#384ad3") + '</div></section>' + newsletter())
+          "Submit", btnstyle="width:100%;height:44px") + '</div></section>' + newsletter())
 
 page("casting", "\"Casting at Elite Male Models | Europe's Premier Male Escort Agency, Setting the Standard Globally\"",
      "\"Explore a world of elite male companionship through our international luxury casting at Elite Male Models. Uncover upscale male escorts, renowned adult stars, and VIP male models—setting the standard in Europe and worldwide.\"",
@@ -345,18 +345,18 @@ page("casting", "\"Casting at Elite Male Models | Europe's Premier Male Escort A
              "You speak English fluently (and preferably at least one other European language).", "You must be honest, serious and responsible, NO blacklisted models.",
              "You have another part or semi full time occupation (student, model, etc.)", "You are outgoing and open-minded.", "You are punctual, responsible and able to keep a scheduled agenda.",
              "You are able to work exclusively at our agency or you work only in few top agencies.", "You are independent and self-confident.", "You are available to travel internationally on short notice."]) +
-     f'''</ul><br><p style="font-weight:700;color:#242323">If you feel you meet the requirements to fit the above profile, apply to join us by filling out the model application form.<br><br>If for some reason you are unable to do this, then send a detailed mail to:<br><a href="mailto:{EMAIL}">{EMAIL}</a></p><br>
+     f'''</ul><br><p style="font-weight:700">If you feel you meet the requirements to fit the above profile, apply to join us by filling out the model application form.<br><br>If for some reason you are unable to do this, then send a detailed mail to:<br><a href="mailto:{EMAIL}">{EMAIL}</a></p><br>
 <p class="grey">Please do not forget to attach a recent and clear picture of yourself, and a photocopy of your ID or Passport.</p><br>
 <p class="grey">Please note that we have a very high amount of casting requests, your application can take up to 1/2 weeks to be reviewed and completed. Models who don't wish to be published in the website can also apply for a private profile.</p><br>
 <p class="grey">We expect you to be discreet and professional towards our company and our clients. You can rest assured that we always treat all information you share with us with total confidentiality.<br><br>Once we have received and processed your application, you will be contacted shortly and we will give you further information. Therefore, please make sure that your contact information is correct.</p><br>
 <p class="grey">To start your application, please complete the application form.</p></div>
 <div class="bg parallax" style="background-image:url('{img("bcb899_0448250dc748450990e0381377306c97~mv2.jpg", 1008, 1800)}');min-height:500px"></div></section>''' +
      bgsec("bcb899_8f369c7c035a4ff081f030be6fd26ded~mv2.jpg", '<div class="wrap" style="padding:88px 14px 120px"><h2 class="t-title c" style="font-size:52px;color:#fff">Model Casting Form</h2>'
-           '<div style="background:#fff;max-width:540px;margin:60px auto 0;padding:40px"><h5 style="font-size:25px;font-weight:400;margin-bottom:30px">Join our team</h5>' +
+           '<div style="max-width:540px;margin:60px auto 0;padding:40px" class="panel"><h5 style="font-size:25px;font-weight:400;margin-bottom:30px">Join our team</h5>' +
            form(['<div style="display:grid;grid-template-columns:1fr 1fr;gap:0 28px">', field("Name"), field("Location"), field("Email", "email", True), field("Phone", "tel"),
                  field("Height"), field("Age"), field("Nationality"), field("Sexual Orientation"), '</div>',
                  '<div class="f"><label>Photos (attach them to the e-mail)</label></div>'],
-                "Apply", style="", btnstyle="width:225px;height:49px;border-radius:30px;background:#373b4d;display:flex;margin:20px auto 0") +
+                "Apply", style="", btnstyle="width:225px;height:49px;display:flex;margin:20px auto 0") +
            '</div></div>', 1420) + newsletter())
 
 # ------------------------------------------------------------------ PRIVACY
@@ -371,7 +371,7 @@ page("network", "Elite Male Models Upscale Gigolo Escort Agency",
      bgsec("18a15b_503569f387d946f2bacec9807ad5b931~mv2.jpg", '''<div class="wrap c" style="padding:138px 14px 120px;color:#fff">
 <h2 class="t-title" style="font-size:53px">Banner Exchange</h2>
 <iframe src="https://www-elitemalemodels-com.filesusr.com/html/18a15b_fb9331ec1b2e8176dcc438657266a3eb.html" width="468" height="90" style="border:0;margin:20px auto;display:block;max-width:100%" title="banner"></iframe>
-<a class="btn" href="mailto:info@elitemodelsvip.com" style="width:319px;height:53px">REQUEST LINK EXCHANGE</a>
+<a class="btn btn-line" href="mailto:info@elitemodelsvip.com" style="width:319px;height:53px">REQUEST LINK EXCHANGE</a>
 <h1 style="font-family:var(--title);font-weight:400;font-size:46px;margin-top:60px">Network</h1></div>''', 705) +
      bgsec("18a15b_f80c6038c8e54063ad3738cc151f632a~mv2.jpg", '''<div class="wrap" style="padding:70px 14px 1500px"><iframe src="https://www-elitemalemodels-com.filesusr.com/html/18a15b_4fb97195fe921dbcb4cf741d3e7e012f.html" width="468" height="85" style="border:0;margin:0 auto;display:block;max-width:100%" title="network"></iframe></div>''', 2212))
 
@@ -382,9 +382,10 @@ for mo in M:
             '<br><h4>RATES</h4>' + "".join(f"<p>{E(x)}</p>" for x in mo["rates"]))
     body = (f'<section class="mhead"><h2>{E(mo["name"])}</h2><p>{E(mo["sub"])}</p></section><section class="slider">{gal}</section>'
             f'<section class="mbody"><div class="info">{info}</div><div class="side" style="background-image:url(\'{img(mo["side"], 980, 2400)}\')"></div></section>'
-            f'<section class="mfoot"><div class="btns"><a class="btn" href="{FB}">PROVIDE FEEDBACK</a><a class="btn" href="book-online.html">BOOK THIS MODEL</a></div>'
+            f'<section class="mfoot"><div class="btns"><a class="btn btn-line" href="{FB}">PROVIDE FEEDBACK</a><a class="btn btn-gold" href="book-online.html">BOOK THIS MODEL</a></div>'
             f'<p><a href="book-online.html" style="text-decoration:none">ADVANCE BOOKING RECOMMENDED for this model our High Class Male Escort available exclusively through Elite Male Models, the ultimate Male Escort Agency. Contact Us for more information and bookings.</a></p></section>')
     page(mo["slug"], mo["title"], mo["meta"], body)
 
 shutil.copy(os.path.join(os.path.dirname(__file__), "style.css"), os.path.join(OUT, "style.css"))
+shutil.copy(os.path.join(os.path.dirname(__file__), "marble.jpg"), os.path.join(OUT, "marble.jpg"))
 print("pages:", len([f for f in os.listdir(OUT) if f.endswith(".html")]))
