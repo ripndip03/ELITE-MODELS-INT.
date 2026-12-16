@@ -204,3 +204,15 @@ main a{color:inherit}
 .agebox .btn-line{background:#111}
 @keyframes agein{from{opacity:0}to{opacity:1}}
 @keyframes ageup{from{opacity:0;transform:translateY(30px) scale(.97)}to{opacity:1;transform:none}}
+
+/* Model cards: thin gold frame with rounded corners and a moving shine */
+.grid{gap:22px;grid-template-columns:repeat(4,242px)}
+.card{padding:3px;border-radius:12px;overflow:hidden;
+  background:linear-gradient(110deg,#7a5414 0%,#a97d25 15%,#d4ab4c 28%,#f4dc94 36%,#fff2c4 40%,#e3c06a 46%,#b8892b 60%,#8b6418 72%,#c9a14a 86%,#7a5414 100%);
+  background-size:260% 100%;animation:goldshine 9s linear infinite;
+  box-shadow:0 4px 14px rgba(0,0,0,.45);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.55),0 0 12px rgba(227,192,106,.35)}
+.card img{border-radius:9px}
+.card span{top:3px;left:3px;right:3px;border-radius:9px 9px 0 0}
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,242px)}}
+@media (max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,242px));gap:16px}}
