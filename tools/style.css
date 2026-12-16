@@ -297,3 +297,7 @@ h1.page,.mhead h2{font-weight:500;letter-spacing:.06em;
 @media (max-width:700px){.topnav .logo.crest{width:76px;height:76px}}
 .logo.crest .cM{font-family:'Pinyon Script',cursive;font-weight:400;font-size:40px;letter-spacing:0}
 .logo.crest .cE{font-size:80px}
+
+/* Crest always visible, pinned to the top-left corner */
+.topnav .logo.crest{display:block;left:24px}
+@media (min-width:1001px) and (max-width:1149px){.topnav .logo.crest{display:block}}
