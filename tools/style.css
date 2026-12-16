@@ -227,3 +227,10 @@ main a{color:inherit}
 .slider img.goldimg{box-sizing:border-box}
 .mbody .side.goldframe{background-image:linear-gradient(110deg,#7a5414 0%,#a97d25 15%,#d4ab4c 28%,#f4dc94 36%,#fff2c4 40%,#e3c06a 46%,#b8892b 60%,#8b6418 72%,#c9a14a 86%,#7a5414 100%);margin:20px 0;display:flex}
 .mbody .side.goldframe>div{flex:1;border-radius:9px;background:center/cover no-repeat}
+
+/* Frames: plain black by default, gold shine only on hover */
+.card,.goldimg,.goldframe,.mbody .side.goldframe{background:#000;background-image:none;animation:none}
+.goldimg{background-color:#000}
+.card:hover,.goldimg:hover,.goldframe:hover,.mbody .side.goldframe:hover{
+  background-image:linear-gradient(110deg,#7a5414 0%,#a97d25 15%,#d4ab4c 28%,#f4dc94 36%,#fff2c4 40%,#e3c06a 46%,#b8892b 60%,#8b6418 72%,#c9a14a 86%,#7a5414 100%);
+  background-size:260% 100%;animation:goldshine 9s linear infinite}
