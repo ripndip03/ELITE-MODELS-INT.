@@ -110,8 +110,8 @@ page("male-companions", '"Elite Male Models: Europe\'s Premier Escort Boys Agenc
 <h2 class="t-title" style="font-size:52px">High Class Escort Companions &amp; Exclusive Male Models in Europe and Worldwide</h2>
 <p style="font-size:20px;font-weight:700;margin-top:36px">Imagine your ideal male escort companion. A handsome, intelligent and friendly male escort who always looks amazing whether for a causal meeting or for a classy dinner date. Meet the best Barcelona male escorts, Madrid male escorts, London male escorts and more! Welcome to Elite Male Models, the Nº1 Male Escort Agency in Spain and Europe.</p></div>''', 763) +
      '<section class="c" style="padding:36px 14px 42px"><h2 class="t-title" style="font-size:54px">Featured Exclusive Male Companions</h2></section>' +
-     '<section class="cols5" style="display:grid;grid-template-columns:repeat(5,1fr);height:877px">' +
-     "".join(f'<img src="{img(i, 404, 1754)}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover">' for i in featured) + '</section>' +
+     '<section class="cols5" style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:0 12px;height:877px">' +
+     "".join(f'<img class="goldimg" src="{img(i, 404, 1754)}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover">' for i in featured) + '</section>' +
      '<section class="c" style="padding:37px 0 40px"><a class="btn btn-line" href="elite-male-europe-companion.html" style="width:340px;height:68px">VIEW EUROPE MODELS</a></section>' +
      bgsec("bcb899_b6a36c9d67c242acb45da4f1ab913c92~mv2.jpg", '''<div class="wrap c" style="color:#fff;padding:62px 14px 70px;font-size:18px">
 <h2 class="t-title" style="font-size:42px;margin-bottom:28px">Our Male Escort Agency represents the most outstanding companions around the world since 2013.</h2>
@@ -379,11 +379,11 @@ page("network", "Elite Male Models Upscale Gigolo Escort Agency",
 
 # ------------------------------------------------------------------ MODEL PROFILES
 for mo in M:
-    gal = "".join(f'<img src="{img(i, 676, 1014)}" alt="{E(mo["name"])}" loading="lazy">' for i in mo["gal"])
+    gal = "".join(f'<img class="goldimg" src="{img(i, 676, 1014)}" alt="{E(mo["name"])}" loading="lazy">' for i in mo["gal"])
     info = ('<h4>ABOUT</h4>' + "".join(f"<p>{E(x)}</p>" for x in mo["about"]) + '<br><h4>PROFILE</h4>' + "".join(f"<p>{E(x)}</p>" for x in mo["profile"]) +
             '<br><h4>RATES</h4>' + "".join(f"<p>{E(x)}</p>" for x in mo["rates"]))
     body = (f'<section class="mhead"><h2>{E(mo["name"])}</h2><p>{E(mo["sub"])}</p></section><section class="slider">{gal}</section>'
-            f'<section class="mbody"><div class="info">{info}</div><div class="side" style="background-image:url(\'{img(mo["side"], 980, 2400)}\')"></div></section>'
+            f'<section class="mbody"><div class="info">{info}</div><div class="side goldframe"><div style="background-image:url(\'{img(mo["side"], 980, 2400)}\')"></div></div></section>'
             f'<section class="mfoot"><div class="btns"><a class="btn btn-line" href="{FB}">PROVIDE FEEDBACK</a><a class="btn btn-gold" href="book-online.html">BOOK THIS MODEL</a></div>'
             f'<p><a href="book-online.html" style="text-decoration:none">ADVANCE BOOKING RECOMMENDED for this model our High Class Male Escort available exclusively through Elite Male Models, the ultimate Male Escort Agency. Contact Us for more information and bookings.</a></p></section>')
     page(mo["slug"], mo["title"], mo["meta"], body)
