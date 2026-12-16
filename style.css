@@ -273,4 +273,4 @@ h1.page,.mhead h2{font-weight:500;letter-spacing:.06em;
   filter:drop-shadow(1px 1px 0 #3a2706) drop-shadow(1px 1px 0 #201502) drop-shadow(0 0 6px rgba(0,0,0,.9))}
 .logo.mono:hover .mm{background:linear-gradient(110deg,#7a5414 0%,#a97d25 15%,#d4ab4c 28%,#f4dc94 36%,#fff2c4 40%,#e3c06a 46%,#b8892b 60%,#8b6418 72%,#c9a14a 86%,#7a5414 100%);
   background-size:260% 100%;-webkit-background-clip:text;background-clip:text;animation:goldshine 4s linear infinite}
-@media (min-width:701px) and (max-width:1149px){.topnav .logo.mono{width:96px}.logo.mono .e{font-size:88px}.logo.mono .mm{font-size:32px}}
+@media (min-width:701px) and (max-width:1149px){.topnav .logo.mono{width:96px;position:relative}.logo.mono .e{font-size:88px}.logo.mono .mm{font-size:32px}}
