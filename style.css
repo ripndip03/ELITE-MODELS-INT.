@@ -1,5 +1,5 @@
 /* Elite Male Models — static copy of the Wix site (base for the redesign) */
-@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Pinyon+Script&family=Jost:wght@400;700&family=Raleway:wght@700&family=Open+Sans:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Pinyon+Script&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@400;700&family=Raleway:wght@700&family=Open+Sans:wght@700&display=swap');
 :root{--futura:'Jost','Futura','Futura PT',sans-serif;--title:'Italiana',serif;--grey:#767676;--blue:#25318d;--w:980px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--futura);color:#000;background:#fff;line-height:1.4}
@@ -234,3 +234,17 @@ main a{color:inherit}
 .card:hover,.goldimg:hover,.goldframe:hover,.mbody .side.goldframe:hover{
   background-image:linear-gradient(110deg,#7a5414 0%,#a97d25 15%,#d4ab4c 28%,#f4dc94 36%,#fff2c4 40%,#e3c06a 46%,#b8892b 60%,#8b6418 72%,#c9a14a 86%,#7a5414 100%);
   background-size:260% 100%;animation:goldshine 9s linear infinite}
+
+/* Display titles (site name, page titles, model names): fashion-editorial Bodoni with a soft entrance and a slow sheen */
+.hero .band a,h1.page,.mhead h2{font-family:'Bodoni Moda',serif;font-optical-sizing:auto}
+.hero .band a{font-weight:400;letter-spacing:.14em;animation:titlein 1.6s cubic-bezier(.2,.8,.2,1) both}
+h1.page,.mhead h2{font-weight:500;letter-spacing:.06em;
+  background:linear-gradient(100deg,var(--ivory) 0%,var(--ivory) 40%,#f4dc94 48%,#fff6dc 50%,#e3c06a 52%,var(--ivory) 60%,var(--ivory) 100%);
+  background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:titlein 1.4s cubic-bezier(.2,.8,.2,1) both,titlesheen 10s ease-in-out 1.4s infinite}
+.mhead h2{font-size:64px}
+.mhead p{letter-spacing:.3em;font-weight:400;font-size:15px;color:var(--gold2);animation:titlein 1.4s .25s cubic-bezier(.2,.8,.2,1) both}
+@keyframes titlein{from{opacity:0;letter-spacing:.45em;filter:blur(6px);transform:translateY(8px)}to{opacity:1;filter:blur(0);transform:none}}
+@keyframes titlesheen{0%,60%{background-position:100% 0}100%{background-position:0 0}}
+@media (max-width:700px){.mhead h2{font-size:44px}}
+@media (prefers-reduced-motion:reduce){.hero .band a,h1.page,.mhead h2,.mhead p{animation:none}}
