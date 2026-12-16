@@ -391,5 +391,5 @@ for mo in M:
     page(mo["slug"], mo["title"], mo["meta"], body)
 
 shutil.copy(os.path.join(os.path.dirname(__file__), "style.css"), os.path.join(OUT, "style.css"))
-shutil.copy(os.path.join(os.path.dirname(__file__), "marble.jpg"), os.path.join(OUT, "marble.jpg"))
+shutil.copy(os.path.join(os.path.dirname(__file__), "marble-grey.jpg"), os.path.join(OUT, "marble-grey.jpg"))
 print("pages:", len([f for f in os.listdir(OUT) if f.endswith(".html")]))
