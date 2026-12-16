@@ -282,3 +282,6 @@ h1.page,.mhead h2{font-weight:500;letter-spacing:.06em;
   background-image:linear-gradient(180deg,#a8823a 0%,#8a6627 45%,#5e4212 100%);opacity:.9}
 .logo.mono .mm{font-size:38px;transform:translate(-50%,-44%);filter:drop-shadow(1px 1px 0 #3a2706) drop-shadow(1px 1px 0 #201502) drop-shadow(0 0 5px rgba(0,0,0,1)) drop-shadow(0 0 2px rgba(0,0,0,1))}
 @media (min-width:701px) and (max-width:1149px){.logo.mono .e{font-size:84px}.logo.mono .mm{font-size:32px}}
+.logo.mono .e{font-size:104px;transform:translate(-62%,-52%);opacity:.95}
+.logo.mono .mm{font-size:36px;transform:translate(-28%,-20%)}
+@media (min-width:701px) and (max-width:1149px){.logo.mono .e{font-size:88px}.logo.mono .mm{font-size:30px}}
