@@ -369,3 +369,8 @@ img{max-width:100%}
 .topnav ul ul a:hover,.topnav ul ul a:focus,.topnav ul ul a.on{color:#f3d58a;
   text-shadow:0 0 6px rgba(227,192,106,.9),0 0 14px rgba(201,161,74,.75),0 0 26px rgba(201,161,74,.45),0 1px 2px rgba(0,0,0,.9)}
 .topnav>ul>li>a.on,.topnav>ul>li>a:hover{color:#f3d58a;text-shadow:0 0 8px rgba(227,192,106,.7),0 0 18px rgba(201,161,74,.4)}
+/* Opción seleccionada más grande */
+.topnav ul ul a{transform-origin:16px 50%;transition:color .25s,text-shadow .25s,transform .25s cubic-bezier(.2,.8,.2,1)}
+.topnav ul ul a:hover,.topnav ul ul a:focus,.topnav ul ul a.on{transform:scale(1.18)}
+.topnav>ul>li>a{display:inline-block;transition:color .25s,text-shadow .25s,transform .25s cubic-bezier(.2,.8,.2,1)}
+.topnav>ul>li>a:hover,.topnav>ul>li>a.on{transform:scale(1.12)}
